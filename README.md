@@ -14,7 +14,7 @@ To use this plugins and themes [BetterDiscord](https://betterdiscord.net/) is re
 
 ## I found a bug...
 
-I'm afraid of bugs, espacially the huge ones... Jokes aside, if you found a bug please report it by sending me a DM ([Carsten#2011](https://discord.com/channels/@me/272360775761264641)) or [join my Discord Server](https://discord.gg/yvJbVga). Thanks for helping me by improving my work!
+I'm afraid of bugs, espacially the huge ones... Jokes aside, if you found a bug please report it by sending me a DM ([Carsten#2011](https://discord.com/channels/@me/272360775761264641)). Thanks for helping me by improving my work!
 
 ## Disclaimer
 
